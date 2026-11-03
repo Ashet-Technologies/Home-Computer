@@ -2311,7 +2311,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "08f27f46-0de4-424e-9cbc-66b392289af5")
-		(property "Reference" "R439"
+		(property "Reference" "R21001"
 			(at 63.5 67.31 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2384,11 +2384,11 @@
 		(instances
 			(project "Backplane"
 				(path "/c6da991a-d3ed-4ac1-8b0d-12cd7ba8539b/d722aa70-6517-4527-99e3-acc9d055bb81"
-					(reference "R440")
+					(reference "R27001")
 					(unit 1)
 				)
 				(path "/c6da991a-d3ed-4ac1-8b0d-12cd7ba8539b/fc1f9b60-4d70-43c3-b323-949d6cdfaf31"
-					(reference "R439")
+					(reference "R21001")
 					(unit 1)
 				)
 			)
@@ -2406,7 +2406,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0c57580a-3c63-4c4b-9600-9d1809703d2d")
-		(property "Reference" "D402"
+		(property "Reference" "D21001"
 			(at 73.025 65.405 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2468,11 +2468,11 @@
 		(instances
 			(project "Backplane"
 				(path "/c6da991a-d3ed-4ac1-8b0d-12cd7ba8539b/d722aa70-6517-4527-99e3-acc9d055bb81"
-					(reference "D403")
+					(reference "D27001")
 					(unit 1)
 				)
 				(path "/c6da991a-d3ed-4ac1-8b0d-12cd7ba8539b/fc1f9b60-4d70-43c3-b323-949d6cdfaf31"
-					(reference "D402")
+					(reference "D21001")
 					(unit 1)
 				)
 			)
@@ -2489,7 +2489,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0d99fe5b-3f40-4568-a4c5-3fdaffc5bb03")
-		(property "Reference" "R2102"
+		(property "Reference" "R21003"
 			(at 137.16 71.12 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2563,11 +2563,11 @@
 		(instances
 			(project "Backplane"
 				(path "/c6da991a-d3ed-4ac1-8b0d-12cd7ba8539b/d722aa70-6517-4527-99e3-acc9d055bb81"
-					(reference "R2202")
+					(reference "R27003")
 					(unit 1)
 				)
 				(path "/c6da991a-d3ed-4ac1-8b0d-12cd7ba8539b/fc1f9b60-4d70-43c3-b323-949d6cdfaf31"
-					(reference "R2102")
+					(reference "R21003")
 					(unit 1)
 				)
 			)
@@ -2584,7 +2584,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "174742b3-6dcb-489a-bbfb-d662a9e4c3b0")
-		(property "Reference" "R1017"
+		(property "Reference" "R21002"
 			(at 68.58 55.88 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2657,11 +2657,11 @@
 		(instances
 			(project "Backplane"
 				(path "/c6da991a-d3ed-4ac1-8b0d-12cd7ba8539b/d722aa70-6517-4527-99e3-acc9d055bb81"
-					(reference "R1018")
+					(reference "R27002")
 					(unit 1)
 				)
 				(path "/c6da991a-d3ed-4ac1-8b0d-12cd7ba8539b/fc1f9b60-4d70-43c3-b323-949d6cdfaf31"
-					(reference "R1017")
+					(reference "R21002")
 					(unit 1)
 				)
 			)
@@ -2678,7 +2678,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "17b41bf2-bff5-45a4-92ef-8923cc512280")
-		(property "Reference" "#PWR02110"
+		(property "Reference" "#PWR021002"
 			(at 81.915 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -2738,11 +2738,11 @@
 		(instances
 			(project "Backplane"
 				(path "/c6da991a-d3ed-4ac1-8b0d-12cd7ba8539b/d722aa70-6517-4527-99e3-acc9d055bb81"
-					(reference "#PWR02111")
+					(reference "#PWR027002")
 					(unit 1)
 				)
 				(path "/c6da991a-d3ed-4ac1-8b0d-12cd7ba8539b/fc1f9b60-4d70-43c3-b323-949d6cdfaf31"
-					(reference "#PWR02110")
+					(reference "#PWR021002")
 					(unit 1)
 				)
 			)
@@ -2761,7 +2761,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1b00d384-1bd4-4568-8ecc-ef4360bd5ec1")
-		(property "Reference" "J2102"
+		(property "Reference" "J21001"
 			(at 140.97 54.6099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2845,11 +2845,11 @@
 		(instances
 			(project "Backplane"
 				(path "/c6da991a-d3ed-4ac1-8b0d-12cd7ba8539b/d722aa70-6517-4527-99e3-acc9d055bb81"
-					(reference "J2202")
+					(reference "J27001")
 					(unit 1)
 				)
 				(path "/c6da991a-d3ed-4ac1-8b0d-12cd7ba8539b/fc1f9b60-4d70-43c3-b323-949d6cdfaf31"
-					(reference "J2102")
+					(reference "J21001")
 					(unit 1)
 				)
 			)
@@ -2867,7 +2867,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "23a9018f-f13e-4adc-895f-43c192274ac0")
-		(property "Reference" "#PWR02109"
+		(property "Reference" "#PWR021003"
 			(at 134.62 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -2927,11 +2927,11 @@
 		(instances
 			(project "Backplane"
 				(path "/c6da991a-d3ed-4ac1-8b0d-12cd7ba8539b/d722aa70-6517-4527-99e3-acc9d055bb81"
-					(reference "#PWR02209")
+					(reference "#PWR027003")
 					(unit 1)
 				)
 				(path "/c6da991a-d3ed-4ac1-8b0d-12cd7ba8539b/fc1f9b60-4d70-43c3-b323-949d6cdfaf31"
-					(reference "#PWR02109")
+					(reference "#PWR021003")
 					(unit 1)
 				)
 			)
@@ -2948,7 +2948,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2c4cf90f-aecc-4012-9e24-90a51ab2b8a0")
-		(property "Reference" "TP2105"
+		(property "Reference" "TP21003"
 			(at 45.085 101.6 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3010,11 +3010,11 @@
 		(instances
 			(project "Backplane"
 				(path "/c6da991a-d3ed-4ac1-8b0d-12cd7ba8539b/d722aa70-6517-4527-99e3-acc9d055bb81"
-					(reference "TP2205")
+					(reference "TP27003")
 					(unit 1)
 				)
 				(path "/c6da991a-d3ed-4ac1-8b0d-12cd7ba8539b/fc1f9b60-4d70-43c3-b323-949d6cdfaf31"
-					(reference "TP2105")
+					(reference "TP21003")
 					(unit 1)
 				)
 			)
@@ -3032,7 +3032,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "386f882e-0546-4c10-8726-b848900c0640")
-		(property "Reference" "#FLG0437"
+		(property "Reference" "#FLG021001"
 			(at 39.37 48.895 0)
 			(hide yes)
 			(show_name no)
@@ -3093,11 +3093,11 @@
 		(instances
 			(project "Backplane"
 				(path "/c6da991a-d3ed-4ac1-8b0d-12cd7ba8539b/d722aa70-6517-4527-99e3-acc9d055bb81"
-					(reference "#FLG0438")
+					(reference "#FLG027001")
 					(unit 1)
 				)
 				(path "/c6da991a-d3ed-4ac1-8b0d-12cd7ba8539b/fc1f9b60-4d70-43c3-b323-949d6cdfaf31"
-					(reference "#FLG0437")
+					(reference "#FLG021001")
 					(unit 1)
 				)
 			)
@@ -3114,7 +3114,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "744ca426-b8d4-43f2-81cf-a15eee96537d")
-		(property "Reference" "NT22"
+		(property "Reference" "NT21001"
 			(at 35.56 52.07 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3188,11 +3188,11 @@
 		(instances
 			(project "Backplane"
 				(path "/c6da991a-d3ed-4ac1-8b0d-12cd7ba8539b/d722aa70-6517-4527-99e3-acc9d055bb81"
-					(reference "NT23")
+					(reference "NT27001")
 					(unit 1)
 				)
 				(path "/c6da991a-d3ed-4ac1-8b0d-12cd7ba8539b/fc1f9b60-4d70-43c3-b323-949d6cdfaf31"
-					(reference "NT22")
+					(reference "NT21001")
 					(unit 1)
 				)
 			)
@@ -3209,7 +3209,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7b5c05c1-5616-4423-b4ee-fe82f0699606")
-		(property "Reference" "TP2103"
+		(property "Reference" "TP21001"
 			(at 45.085 95.25 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3271,11 +3271,11 @@
 		(instances
 			(project "Backplane"
 				(path "/c6da991a-d3ed-4ac1-8b0d-12cd7ba8539b/d722aa70-6517-4527-99e3-acc9d055bb81"
-					(reference "TP2203")
+					(reference "TP27001")
 					(unit 1)
 				)
 				(path "/c6da991a-d3ed-4ac1-8b0d-12cd7ba8539b/fc1f9b60-4d70-43c3-b323-949d6cdfaf31"
-					(reference "TP2103")
+					(reference "TP21001")
 					(unit 1)
 				)
 			)
@@ -3292,7 +3292,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "908a05c9-e82c-41b3-a47c-b665766edfed")
-		(property "Reference" "TP2104"
+		(property "Reference" "TP21002"
 			(at 45.085 98.425 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3354,11 +3354,11 @@
 		(instances
 			(project "Backplane"
 				(path "/c6da991a-d3ed-4ac1-8b0d-12cd7ba8539b/d722aa70-6517-4527-99e3-acc9d055bb81"
-					(reference "TP2204")
+					(reference "TP27002")
 					(unit 1)
 				)
 				(path "/c6da991a-d3ed-4ac1-8b0d-12cd7ba8539b/fc1f9b60-4d70-43c3-b323-949d6cdfaf31"
-					(reference "TP2104")
+					(reference "TP21002")
 					(unit 1)
 				)
 			)
@@ -3376,7 +3376,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "966f7c4f-abd8-4146-899a-5a86cc6d9043")
-		(property "Reference" "C132"
+		(property "Reference" "C21001"
 			(at 47.625 59.0549 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3451,11 +3451,11 @@
 		(instances
 			(project "Backplane"
 				(path "/c6da991a-d3ed-4ac1-8b0d-12cd7ba8539b/d722aa70-6517-4527-99e3-acc9d055bb81"
-					(reference "C133")
+					(reference "C27001")
 					(unit 1)
 				)
 				(path "/c6da991a-d3ed-4ac1-8b0d-12cd7ba8539b/fc1f9b60-4d70-43c3-b323-949d6cdfaf31"
-					(reference "C132")
+					(reference "C21001")
 					(unit 1)
 				)
 			)
@@ -3473,7 +3473,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ae3aabd0-2ffe-481b-9366-a3b986e04241")
-		(property "Reference" "U16"
+		(property "Reference" "U21001"
 			(at 81.915 44.45 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3555,11 +3555,11 @@
 		(instances
 			(project "Backplane"
 				(path "/c6da991a-d3ed-4ac1-8b0d-12cd7ba8539b/d722aa70-6517-4527-99e3-acc9d055bb81"
-					(reference "U17")
+					(reference "U27001")
 					(unit 1)
 				)
 				(path "/c6da991a-d3ed-4ac1-8b0d-12cd7ba8539b/fc1f9b60-4d70-43c3-b323-949d6cdfaf31"
-					(reference "U16")
+					(reference "U21001")
 					(unit 1)
 				)
 			)
@@ -3576,7 +3576,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "bc688828-d68a-40fa-9d4f-a3636417566b")
-		(property "Reference" "#PWR0166"
+		(property "Reference" "#PWR021001"
 			(at 50.8 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -3637,11 +3637,11 @@
 		(instances
 			(project "Backplane"
 				(path "/c6da991a-d3ed-4ac1-8b0d-12cd7ba8539b/d722aa70-6517-4527-99e3-acc9d055bb81"
-					(reference "#PWR0167")
+					(reference "#PWR027001")
 					(unit 1)
 				)
 				(path "/c6da991a-d3ed-4ac1-8b0d-12cd7ba8539b/fc1f9b60-4d70-43c3-b323-949d6cdfaf31"
-					(reference "#PWR0166")
+					(reference "#PWR021001")
 					(unit 1)
 				)
 			)
@@ -3658,7 +3658,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c97baff4-4ceb-451a-8b83-5b47693eca6b")
-		(property "Reference" "R2103"
+		(property "Reference" "R21004"
 			(at 139.7 71.12 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3732,11 +3732,11 @@
 		(instances
 			(project "Backplane"
 				(path "/c6da991a-d3ed-4ac1-8b0d-12cd7ba8539b/d722aa70-6517-4527-99e3-acc9d055bb81"
-					(reference "R2203")
+					(reference "R27004")
 					(unit 1)
 				)
 				(path "/c6da991a-d3ed-4ac1-8b0d-12cd7ba8539b/fc1f9b60-4d70-43c3-b323-949d6cdfaf31"
-					(reference "R2103")
+					(reference "R21004")
 					(unit 1)
 				)
 			)

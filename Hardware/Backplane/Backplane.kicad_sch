@@ -3619,7 +3619,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "02811c6a-eac1-423d-b686-5b45792d3454")
-		(property "Reference" "J1"
+		(property "Reference" "J1001"
 			(at 140.97 24.765 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3868,7 +3868,7 @@
 		(instances
 			(project "Backplane"
 				(path "/c6da991a-d3ed-4ac1-8b0d-12cd7ba8539b"
-					(reference "J1")
+					(reference "J1001")
 					(unit 1)
 				)
 			)
@@ -3886,7 +3886,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0602b819-a410-4896-abf5-5bd1294a936c")
-		(property "Reference" "#FLG0439"
+		(property "Reference" "#FLG01001"
 			(at 114.3 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -3947,7 +3947,7 @@
 		(instances
 			(project "Backplane"
 				(path "/c6da991a-d3ed-4ac1-8b0d-12cd7ba8539b"
-					(reference "#FLG0439")
+					(reference "#FLG01001")
 					(unit 1)
 				)
 			)
@@ -3964,7 +3964,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0953a8c7-b0bd-4c20-9831-7986aeafdc64")
-		(property "Reference" "#PWR01026"
+		(property "Reference" "#PWR01013"
 			(at 116.84 100.965 0)
 			(hide yes)
 			(show_name no)
@@ -4025,7 +4025,7 @@
 		(instances
 			(project "Backplane"
 				(path "/c6da991a-d3ed-4ac1-8b0d-12cd7ba8539b"
-					(reference "#PWR01026")
+					(reference "#PWR01013")
 					(unit 1)
 				)
 			)
@@ -4043,7 +4043,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0f555f71-6dcd-4b70-8525-7133cb55e993")
-		(property "Reference" "#PWR0133"
+		(property "Reference" "#PWR01002"
 			(at 111.76 42.545 0)
 			(hide yes)
 			(show_name no)
@@ -4103,7 +4103,7 @@
 		(instances
 			(project "Backplane"
 				(path "/c6da991a-d3ed-4ac1-8b0d-12cd7ba8539b"
-					(reference "#PWR0133")
+					(reference "#PWR01002")
 					(unit 1)
 				)
 			)
@@ -4120,7 +4120,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "107a247a-b4cb-4bc7-aa01-4f953f6ac94c")
-		(property "Reference" "R441"
+		(property "Reference" "R1003"
 			(at 111.125 42.545 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4194,7 +4194,7 @@
 		(instances
 			(project "Backplane"
 				(path "/c6da991a-d3ed-4ac1-8b0d-12cd7ba8539b"
-					(reference "R441")
+					(reference "R1003")
 					(unit 1)
 				)
 			)
@@ -4212,7 +4212,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1572d1c2-6197-4688-b1f6-6a2c4b3edd4b")
-		(property "Reference" "#PWR01047"
+		(property "Reference" "#PWR01024"
 			(at 165.1 78.105 0)
 			(hide yes)
 			(show_name no)
@@ -4273,7 +4273,7 @@
 		(instances
 			(project "Backplane"
 				(path "/c6da991a-d3ed-4ac1-8b0d-12cd7ba8539b"
-					(reference "#PWR01047")
+					(reference "#PWR01024")
 					(unit 1)
 				)
 			)
@@ -4290,7 +4290,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1f7eb266-19d3-4cb4-b5ec-eb31a66a5f69")
-		(property "Reference" "D1006"
+		(property "Reference" "D1001"
 			(at 197.485 50.8 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4352,7 +4352,7 @@
 		(instances
 			(project "Backplane"
 				(path "/c6da991a-d3ed-4ac1-8b0d-12cd7ba8539b"
-					(reference "D1006")
+					(reference "D1001")
 					(unit 1)
 				)
 			)
@@ -4370,7 +4370,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "202350f9-fcb9-452f-b437-eef89488396c")
-		(property "Reference" "#PWR0131"
+		(property "Reference" "#PWR01005"
 			(at 127 37.465 0)
 			(hide yes)
 			(show_name no)
@@ -4430,7 +4430,7 @@
 		(instances
 			(project "Backplane"
 				(path "/c6da991a-d3ed-4ac1-8b0d-12cd7ba8539b"
-					(reference "#PWR0131")
+					(reference "#PWR01005")
 					(unit 1)
 				)
 			)
@@ -4447,7 +4447,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "25192e09-a7c1-4cce-ab41-a4264292fe19")
-		(property "Reference" "R103"
+		(property "Reference" "R1001"
 			(at 84.455 34.925 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4521,7 +4521,7 @@
 		(instances
 			(project "Backplane"
 				(path "/c6da991a-d3ed-4ac1-8b0d-12cd7ba8539b"
-					(reference "R103")
+					(reference "R1001")
 					(unit 1)
 				)
 			)
@@ -4539,7 +4539,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2fdf715a-2549-4e0a-b39e-7700f817b606")
-		(property "Reference" "#PWR01051"
+		(property "Reference" "#PWR01020"
 			(at 165.1 42.545 0)
 			(hide yes)
 			(show_name no)
@@ -4600,7 +4600,7 @@
 		(instances
 			(project "Backplane"
 				(path "/c6da991a-d3ed-4ac1-8b0d-12cd7ba8539b"
-					(reference "#PWR01051")
+					(reference "#PWR01020")
 					(unit 1)
 				)
 			)
@@ -4617,7 +4617,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "303fcc80-239f-4531-adaf-d046ac4ba23d")
-		(property "Reference" "#PWR01017"
+		(property "Reference" "#PWR01009"
 			(at 116.84 70.485 0)
 			(hide yes)
 			(show_name no)
@@ -4678,7 +4678,7 @@
 		(instances
 			(project "Backplane"
 				(path "/c6da991a-d3ed-4ac1-8b0d-12cd7ba8539b"
-					(reference "#PWR01017")
+					(reference "#PWR01009")
 					(unit 1)
 				)
 			)
@@ -4695,7 +4695,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3075c936-7b04-46cb-8527-3e753b468c51")
-		(property "Reference" "#PWR01019"
+		(property "Reference" "#PWR01011"
 			(at 116.84 85.725 0)
 			(hide yes)
 			(show_name no)
@@ -4756,7 +4756,7 @@
 		(instances
 			(project "Backplane"
 				(path "/c6da991a-d3ed-4ac1-8b0d-12cd7ba8539b"
-					(reference "#PWR01019")
+					(reference "#PWR01011")
 					(unit 1)
 				)
 			)
@@ -4773,7 +4773,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "34233c69-4b9c-4ddf-ab0d-6a806b20e79c")
-		(property "Reference" "#PWR01016"
+		(property "Reference" "#PWR01008"
 			(at 116.84 62.865 0)
 			(hide yes)
 			(show_name no)
@@ -4834,7 +4834,7 @@
 		(instances
 			(project "Backplane"
 				(path "/c6da991a-d3ed-4ac1-8b0d-12cd7ba8539b"
-					(reference "#PWR01016")
+					(reference "#PWR01008")
 					(unit 1)
 				)
 			)
@@ -4851,7 +4851,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "35129ae4-8e55-47d6-a3b9-499fdfde63cc")
-		(property "Reference" "R423"
+		(property "Reference" "R1006"
 			(at 165.1 50.165 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4925,7 +4925,7 @@
 		(instances
 			(project "Backplane"
 				(path "/c6da991a-d3ed-4ac1-8b0d-12cd7ba8539b"
-					(reference "R423")
+					(reference "R1006")
 					(unit 1)
 				)
 			)
@@ -4942,7 +4942,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3ebaffb1-4643-4830-99ba-48d18d534b5c")
-		(property "Reference" "R422"
+		(property "Reference" "R1005"
 			(at 165.1 47.625 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5016,7 +5016,7 @@
 		(instances
 			(project "Backplane"
 				(path "/c6da991a-d3ed-4ac1-8b0d-12cd7ba8539b"
-					(reference "R422")
+					(reference "R1005")
 					(unit 1)
 				)
 			)
@@ -5034,7 +5034,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3ec39407-ec28-40e6-b416-bb0e25c8fe2d")
-		(property "Reference" "#PWR0132"
+		(property "Reference" "#PWR01006"
 			(at 127 40.005 0)
 			(hide yes)
 			(show_name no)
@@ -5094,7 +5094,7 @@
 		(instances
 			(project "Backplane"
 				(path "/c6da991a-d3ed-4ac1-8b0d-12cd7ba8539b"
-					(reference "#PWR0132")
+					(reference "#PWR01006")
 					(unit 1)
 				)
 			)
@@ -5112,7 +5112,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3ed0ac11-d081-4179-b980-16031ccc19e6")
-		(property "Reference" "#PWR0437"
+		(property "Reference" "#PWR01030"
 			(at 177.8 45.085 0)
 			(hide yes)
 			(show_name no)
@@ -5173,7 +5173,7 @@
 		(instances
 			(project "Backplane"
 				(path "/c6da991a-d3ed-4ac1-8b0d-12cd7ba8539b"
-					(reference "#PWR0437")
+					(reference "#PWR01030")
 					(unit 1)
 				)
 			)
@@ -5190,7 +5190,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3f7656bd-5973-4dda-ba36-8f03c2d825b7")
-		(property "Reference" "#PWR01018"
+		(property "Reference" "#PWR01010"
 			(at 116.84 78.105 0)
 			(hide yes)
 			(show_name no)
@@ -5251,7 +5251,7 @@
 		(instances
 			(project "Backplane"
 				(path "/c6da991a-d3ed-4ac1-8b0d-12cd7ba8539b"
-					(reference "#PWR01018")
+					(reference "#PWR01010")
 					(unit 1)
 				)
 			)
@@ -5268,7 +5268,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4fcdd942-adf7-4bf4-b7bc-9591f2a56100")
-		(property "Reference" "R421"
+		(property "Reference" "R1004"
 			(at 165.1 45.085 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5342,7 +5342,7 @@
 		(instances
 			(project "Backplane"
 				(path "/c6da991a-d3ed-4ac1-8b0d-12cd7ba8539b"
-					(reference "R421")
+					(reference "R1004")
 					(unit 1)
 				)
 			)
@@ -5360,7 +5360,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "71fadd28-62c9-46aa-9cec-1d222100bd74")
-		(property "Reference" "#PWR01049"
+		(property "Reference" "#PWR01022"
 			(at 165.1 62.865 0)
 			(hide yes)
 			(show_name no)
@@ -5421,7 +5421,7 @@
 		(instances
 			(project "Backplane"
 				(path "/c6da991a-d3ed-4ac1-8b0d-12cd7ba8539b"
-					(reference "#PWR01049")
+					(reference "#PWR01022")
 					(unit 1)
 				)
 			)
@@ -5439,7 +5439,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "7a0266e5-2000-438e-b430-8abd2796dff9")
-		(property "Reference" "#PWR0440"
+		(property "Reference" "#PWR01033"
 			(at 177.8 52.705 0)
 			(hide yes)
 			(show_name no)
@@ -5500,7 +5500,7 @@
 		(instances
 			(project "Backplane"
 				(path "/c6da991a-d3ed-4ac1-8b0d-12cd7ba8539b"
-					(reference "#PWR0440")
+					(reference "#PWR01033")
 					(unit 1)
 				)
 			)
@@ -5518,7 +5518,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7c04dfa7-e98a-4009-925c-99a209eb7f3c")
-		(property "Reference" "#PWR01045"
+		(property "Reference" "#PWR01026"
 			(at 165.1 93.345 0)
 			(hide yes)
 			(show_name no)
@@ -5579,7 +5579,7 @@
 		(instances
 			(project "Backplane"
 				(path "/c6da991a-d3ed-4ac1-8b0d-12cd7ba8539b"
-					(reference "#PWR01045")
+					(reference "#PWR01026")
 					(unit 1)
 				)
 			)
@@ -5596,7 +5596,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8ea030d5-ca75-43c3-9274-2e887c0c8456")
-		(property "Reference" "#PWR0126"
+		(property "Reference" "#PWR01001"
 			(at 87.63 33.655 0)
 			(hide yes)
 			(show_name no)
@@ -5656,7 +5656,7 @@
 		(instances
 			(project "Backplane"
 				(path "/c6da991a-d3ed-4ac1-8b0d-12cd7ba8539b"
-					(reference "#PWR0126")
+					(reference "#PWR01001")
 					(unit 1)
 				)
 			)
@@ -5674,7 +5674,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "95235878-3c55-47d8-a209-b64885c88349")
-		(property "Reference" "#PWR01036"
+		(property "Reference" "#PWR01016"
 			(at 165.1 32.385 0)
 			(hide yes)
 			(show_name no)
@@ -5735,7 +5735,7 @@
 		(instances
 			(project "Backplane"
 				(path "/c6da991a-d3ed-4ac1-8b0d-12cd7ba8539b"
-					(reference "#PWR01036")
+					(reference "#PWR01016")
 					(unit 1)
 				)
 			)
@@ -5752,7 +5752,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "965e20ba-85a0-432e-982d-26b947563381")
-		(property "Reference" "#PWR01041"
+		(property "Reference" "#PWR01015"
 			(at 116.84 113.665 0)
 			(hide yes)
 			(show_name no)
@@ -5813,7 +5813,7 @@
 		(instances
 			(project "Backplane"
 				(path "/c6da991a-d3ed-4ac1-8b0d-12cd7ba8539b"
-					(reference "#PWR01041")
+					(reference "#PWR01015")
 					(unit 1)
 				)
 			)
@@ -5830,7 +5830,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9ad3f061-0362-4730-ab02-c62fbad3683c")
-		(property "Reference" "#PWR01023"
+		(property "Reference" "#PWR01012"
 			(at 116.84 93.345 0)
 			(hide yes)
 			(show_name no)
@@ -5891,7 +5891,7 @@
 		(instances
 			(project "Backplane"
 				(path "/c6da991a-d3ed-4ac1-8b0d-12cd7ba8539b"
-					(reference "#PWR01023")
+					(reference "#PWR01012")
 					(unit 1)
 				)
 			)
@@ -5909,7 +5909,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9e8ce3dc-afed-4222-ad38-64103959cbe2")
-		(property "Reference" "#PWR01048"
+		(property "Reference" "#PWR01023"
 			(at 165.1 70.485 0)
 			(hide yes)
 			(show_name no)
@@ -5970,7 +5970,7 @@
 		(instances
 			(project "Backplane"
 				(path "/c6da991a-d3ed-4ac1-8b0d-12cd7ba8539b"
-					(reference "#PWR01048")
+					(reference "#PWR01023")
 					(unit 1)
 				)
 			)
@@ -5987,7 +5987,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a31e842d-b3e3-4458-a64a-00d7fa7d2933")
-		(property "Reference" "#PWR0119"
+		(property "Reference" "#PWR01034"
 			(at 203.2 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -6048,7 +6048,7 @@
 		(instances
 			(project "Backplane"
 				(path "/c6da991a-d3ed-4ac1-8b0d-12cd7ba8539b"
-					(reference "#PWR0119")
+					(reference "#PWR01034")
 					(unit 1)
 				)
 			)
@@ -6066,7 +6066,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a49b644a-91b5-4cdf-bc92-c306927b9495")
-		(property "Reference" "#PWR01044"
+		(property "Reference" "#PWR01027"
 			(at 165.1 100.965 0)
 			(hide yes)
 			(show_name no)
@@ -6127,7 +6127,7 @@
 		(instances
 			(project "Backplane"
 				(path "/c6da991a-d3ed-4ac1-8b0d-12cd7ba8539b"
-					(reference "#PWR01044")
+					(reference "#PWR01027")
 					(unit 1)
 				)
 			)
@@ -6145,7 +6145,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "aa6228d6-e112-4ff8-b347-78a2700b3d9e")
-		(property "Reference" "#PWR0439"
+		(property "Reference" "#PWR01032"
 			(at 177.8 50.165 0)
 			(hide yes)
 			(show_name no)
@@ -6206,7 +6206,7 @@
 		(instances
 			(project "Backplane"
 				(path "/c6da991a-d3ed-4ac1-8b0d-12cd7ba8539b"
-					(reference "#PWR0439")
+					(reference "#PWR01032")
 					(unit 1)
 				)
 			)
@@ -6223,7 +6223,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ac4dabe3-9942-44cf-bbfe-f54fb4d9bff8")
-		(property "Reference" "#PWR01037"
+		(property "Reference" "#PWR01014"
 			(at 116.84 108.585 0)
 			(hide yes)
 			(show_name no)
@@ -6284,7 +6284,7 @@
 		(instances
 			(project "Backplane"
 				(path "/c6da991a-d3ed-4ac1-8b0d-12cd7ba8539b"
-					(reference "#PWR01037")
+					(reference "#PWR01014")
 					(unit 1)
 				)
 			)
@@ -6301,7 +6301,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "bf5ae1db-3775-487e-be83-4acec8d73bce")
-		(property "Reference" "#PWR0116"
+		(property "Reference" "#PWR01017"
 			(at 154.94 34.925 0)
 			(hide yes)
 			(show_name no)
@@ -6361,7 +6361,7 @@
 		(instances
 			(project "Backplane"
 				(path "/c6da991a-d3ed-4ac1-8b0d-12cd7ba8539b"
-					(reference "#PWR0116")
+					(reference "#PWR01017")
 					(unit 1)
 				)
 			)
@@ -6379,7 +6379,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d2638e04-f9e1-495c-bb3c-c65f5104f0a2")
-		(property "Reference" "#PWR01042"
+		(property "Reference" "#PWR01029"
 			(at 165.1 113.665 0)
 			(hide yes)
 			(show_name no)
@@ -6440,7 +6440,7 @@
 		(instances
 			(project "Backplane"
 				(path "/c6da991a-d3ed-4ac1-8b0d-12cd7ba8539b"
-					(reference "#PWR01042")
+					(reference "#PWR01029")
 					(unit 1)
 				)
 			)
@@ -6457,7 +6457,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d43d18df-a342-4229-a3ab-513db797744f")
-		(property "Reference" "R1012"
+		(property "Reference" "R1008"
 			(at 187.96 52.705 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6530,7 +6530,7 @@
 		(instances
 			(project "Backplane"
 				(path "/c6da991a-d3ed-4ac1-8b0d-12cd7ba8539b"
-					(reference "R1012")
+					(reference "R1008")
 					(unit 1)
 				)
 			)
@@ -6547,7 +6547,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "de10a2f9-1991-4a0f-8e43-536d3491e318")
-		(property "Reference" "R424"
+		(property "Reference" "R1007"
 			(at 165.1 52.705 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6621,7 +6621,7 @@
 		(instances
 			(project "Backplane"
 				(path "/c6da991a-d3ed-4ac1-8b0d-12cd7ba8539b"
-					(reference "R424")
+					(reference "R1007")
 					(unit 1)
 				)
 			)
@@ -6638,7 +6638,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "de5b0b56-d9dc-46d6-ac1f-3f2322f30f10")
-		(property "Reference" "R102"
+		(property "Reference" "R1002"
 			(at 88.265 34.925 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6712,7 +6712,7 @@
 		(instances
 			(project "Backplane"
 				(path "/c6da991a-d3ed-4ac1-8b0d-12cd7ba8539b"
-					(reference "R102")
+					(reference "R1002")
 					(unit 1)
 				)
 			)
@@ -6729,7 +6729,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e8d9f33d-27eb-4779-8d84-c7072ffcb4b6")
-		(property "Reference" "#PWR0118"
+		(property "Reference" "#PWR01019"
 			(at 154.94 40.005 0)
 			(hide yes)
 			(show_name no)
@@ -6789,7 +6789,7 @@
 		(instances
 			(project "Backplane"
 				(path "/c6da991a-d3ed-4ac1-8b0d-12cd7ba8539b"
-					(reference "#PWR0118")
+					(reference "#PWR01019")
 					(unit 1)
 				)
 			)
@@ -6806,7 +6806,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "edcfe0e2-3a46-4bdc-ac99-2ec8a5a8aabd")
-		(property "Reference" "#PWR01013"
+		(property "Reference" "#PWR01003"
 			(at 116.84 32.385 0)
 			(hide yes)
 			(show_name no)
@@ -6867,7 +6867,7 @@
 		(instances
 			(project "Backplane"
 				(path "/c6da991a-d3ed-4ac1-8b0d-12cd7ba8539b"
-					(reference "#PWR01013")
+					(reference "#PWR01003")
 					(unit 1)
 				)
 			)
@@ -6885,7 +6885,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f0e2919c-6b09-4aed-b4ec-f3d6cdad4969")
-		(property "Reference" "#PWR0130"
+		(property "Reference" "#PWR01004"
 			(at 127 34.925 0)
 			(hide yes)
 			(show_name no)
@@ -6945,7 +6945,7 @@
 		(instances
 			(project "Backplane"
 				(path "/c6da991a-d3ed-4ac1-8b0d-12cd7ba8539b"
-					(reference "#PWR0130")
+					(reference "#PWR01004")
 					(unit 1)
 				)
 			)
@@ -6963,7 +6963,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f656f48a-cc5c-4903-86ef-c153e83e30f2")
-		(property "Reference" "#PWR01046"
+		(property "Reference" "#PWR01025"
 			(at 165.1 85.725 0)
 			(hide yes)
 			(show_name no)
@@ -7024,7 +7024,7 @@
 		(instances
 			(project "Backplane"
 				(path "/c6da991a-d3ed-4ac1-8b0d-12cd7ba8539b"
-					(reference "#PWR01046")
+					(reference "#PWR01025")
 					(unit 1)
 				)
 			)
@@ -7042,7 +7042,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f85334b8-6a94-41cd-8b62-f381a93fff6e")
-		(property "Reference" "#PWR0438"
+		(property "Reference" "#PWR01031"
 			(at 177.8 47.625 0)
 			(hide yes)
 			(show_name no)
@@ -7103,7 +7103,7 @@
 		(instances
 			(project "Backplane"
 				(path "/c6da991a-d3ed-4ac1-8b0d-12cd7ba8539b"
-					(reference "#PWR0438")
+					(reference "#PWR01031")
 					(unit 1)
 				)
 			)
@@ -7121,7 +7121,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "fc26bc1b-a786-47be-8be0-7b69b10c972a")
-		(property "Reference" "#PWR01043"
+		(property "Reference" "#PWR01028"
 			(at 165.1 108.585 0)
 			(hide yes)
 			(show_name no)
@@ -7182,7 +7182,7 @@
 		(instances
 			(project "Backplane"
 				(path "/c6da991a-d3ed-4ac1-8b0d-12cd7ba8539b"
-					(reference "#PWR01043")
+					(reference "#PWR01028")
 					(unit 1)
 				)
 			)
@@ -7199,7 +7199,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "fc3f0b17-ac7d-4d51-96b2-da664163a648")
-		(property "Reference" "#PWR01015"
+		(property "Reference" "#PWR01007"
 			(at 116.84 55.245 0)
 			(hide yes)
 			(show_name no)
@@ -7260,7 +7260,7 @@
 		(instances
 			(project "Backplane"
 				(path "/c6da991a-d3ed-4ac1-8b0d-12cd7ba8539b"
-					(reference "#PWR01015")
+					(reference "#PWR01007")
 					(unit 1)
 				)
 			)
@@ -7278,7 +7278,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "fcc03c18-0ce9-41de-a59c-bdf58247b0ea")
-		(property "Reference" "#PWR01050"
+		(property "Reference" "#PWR01021"
 			(at 165.1 57.785 0)
 			(hide yes)
 			(show_name no)
@@ -7339,7 +7339,7 @@
 		(instances
 			(project "Backplane"
 				(path "/c6da991a-d3ed-4ac1-8b0d-12cd7ba8539b"
-					(reference "#PWR01050")
+					(reference "#PWR01021")
 					(unit 1)
 				)
 			)
@@ -7356,7 +7356,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "fd7f748c-0bf0-465f-8d19-bc1a2bb6b417")
-		(property "Reference" "#PWR0117"
+		(property "Reference" "#PWR01018"
 			(at 154.94 37.465 0)
 			(hide yes)
 			(show_name no)
@@ -7416,7 +7416,7 @@
 		(instances
 			(project "Backplane"
 				(path "/c6da991a-d3ed-4ac1-8b0d-12cd7ba8539b"
-					(reference "#PWR0117")
+					(reference "#PWR01018")
 					(unit 1)
 				)
 			)

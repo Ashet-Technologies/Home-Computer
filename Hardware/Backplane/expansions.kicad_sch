@@ -8470,7 +8470,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "001f5e89-7607-416c-900d-69a9254a4828")
-		(property "Reference" "#PWR0108"
+		(property "Reference" "#PWR030014"
 			(at 124.46 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -8530,7 +8530,7 @@
 		(instances
 			(project "Backplane"
 				(path "/c6da991a-d3ed-4ac1-8b0d-12cd7ba8539b/fc524bed-e1de-43ff-9b23-75610ded7ea1"
-					(reference "#PWR0108")
+					(reference "#PWR030014")
 					(unit 1)
 				)
 			)
@@ -8547,7 +8547,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0d968855-0305-4b58-8fc2-4eb25c2e6145")
-		(property "Reference" "#PWR0104"
+		(property "Reference" "#PWR030006"
 			(at 79.375 143.51 0)
 			(hide yes)
 			(show_name no)
@@ -8607,7 +8607,7 @@
 		(instances
 			(project "Backplane"
 				(path "/c6da991a-d3ed-4ac1-8b0d-12cd7ba8539b/fc524bed-e1de-43ff-9b23-75610ded7ea1"
-					(reference "#PWR0104")
+					(reference "#PWR030006")
 					(unit 1)
 				)
 			)
@@ -8624,7 +8624,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "174e4150-f593-4906-a42e-ac9e26310757")
-		(property "Reference" "#PWR0114"
+		(property "Reference" "#PWR030012"
 			(at 123.825 143.51 0)
 			(hide yes)
 			(show_name no)
@@ -8684,7 +8684,7 @@
 		(instances
 			(project "Backplane"
 				(path "/c6da991a-d3ed-4ac1-8b0d-12cd7ba8539b/fc524bed-e1de-43ff-9b23-75610ded7ea1"
-					(reference "#PWR0114")
+					(reference "#PWR030012")
 					(unit 1)
 				)
 			)
@@ -8701,7 +8701,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "19800f23-73d0-4d23-8acf-f2c1bca48f2a")
-		(property "Reference" "#PWR0265"
+		(property "Reference" "#PWR030015"
 			(at 133.35 177.165 0)
 			(hide yes)
 			(show_name no)
@@ -8762,7 +8762,7 @@
 		(instances
 			(project "Backplane"
 				(path "/c6da991a-d3ed-4ac1-8b0d-12cd7ba8539b/fc524bed-e1de-43ff-9b23-75610ded7ea1"
-					(reference "#PWR0265")
+					(reference "#PWR030015")
 					(unit 1)
 				)
 			)
@@ -8780,7 +8780,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1aa44757-29d5-4a2a-8e63-178a44b887e6")
-		(property "Reference" "#PWR02930"
+		(property "Reference" "#PWR030024"
 			(at 203.2 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -8840,7 +8840,7 @@
 		(instances
 			(project "Backplane"
 				(path "/c6da991a-d3ed-4ac1-8b0d-12cd7ba8539b/fc524bed-e1de-43ff-9b23-75610ded7ea1"
-					(reference "#PWR02930")
+					(reference "#PWR030024")
 					(unit 1)
 				)
 			)
@@ -8857,7 +8857,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "24010486-7383-48dc-ad17-cb459b481062")
-		(property "Reference" "#PWR0259"
+		(property "Reference" "#PWR030005"
 			(at 75.565 175.895 0)
 			(hide yes)
 			(show_name no)
@@ -8918,7 +8918,7 @@
 		(instances
 			(project "Backplane"
 				(path "/c6da991a-d3ed-4ac1-8b0d-12cd7ba8539b/fc524bed-e1de-43ff-9b23-75610ded7ea1"
-					(reference "#PWR0259")
+					(reference "#PWR030005")
 					(unit 1)
 				)
 			)
@@ -8935,7 +8935,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "299bc2e7-9a4b-4278-8921-bcf3e7dace55")
-		(property "Reference" "#PWR0266"
+		(property "Reference" "#PWR030016"
 			(at 133.35 194.945 0)
 			(hide yes)
 			(show_name no)
@@ -8995,7 +8995,7 @@
 		(instances
 			(project "Backplane"
 				(path "/c6da991a-d3ed-4ac1-8b0d-12cd7ba8539b/fc524bed-e1de-43ff-9b23-75610ded7ea1"
-					(reference "#PWR0266")
+					(reference "#PWR030016")
 					(unit 1)
 				)
 			)
@@ -9012,7 +9012,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3277fc1b-2b49-4ae8-b2a6-a5744a71f1d6")
-		(property "Reference" "#PWR0270"
+		(property "Reference" "#PWR030004"
 			(at 63.5 191.135 0)
 			(hide yes)
 			(show_name no)
@@ -9072,7 +9072,7 @@
 		(instances
 			(project "Backplane"
 				(path "/c6da991a-d3ed-4ac1-8b0d-12cd7ba8539b/fc524bed-e1de-43ff-9b23-75610ded7ea1"
-					(reference "#PWR0270")
+					(reference "#PWR030004")
 					(unit 1)
 				)
 			)
@@ -9090,7 +9090,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3afa02e1-924d-4f46-9679-34443bc4f7a9")
-		(property "Reference" "#PWR0268"
+		(property "Reference" "#PWR030018"
 			(at 151.13 191.135 0)
 			(hide yes)
 			(show_name no)
@@ -9150,7 +9150,7 @@
 		(instances
 			(project "Backplane"
 				(path "/c6da991a-d3ed-4ac1-8b0d-12cd7ba8539b/fc524bed-e1de-43ff-9b23-75610ded7ea1"
-					(reference "#PWR0268")
+					(reference "#PWR030018")
 					(unit 1)
 				)
 			)
@@ -9167,7 +9167,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "483bfe4d-9ce9-4b1a-97fc-7eb0e8c74743")
-		(property "Reference" "R207"
+		(property "Reference" "R30001"
 			(at 78.105 175.895 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9240,7 +9240,7 @@
 		(instances
 			(project "Backplane"
 				(path "/c6da991a-d3ed-4ac1-8b0d-12cd7ba8539b/fc524bed-e1de-43ff-9b23-75610ded7ea1"
-					(reference "R207")
+					(reference "R30001")
 					(unit 1)
 				)
 			)
@@ -9258,7 +9258,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "486317e4-0595-420b-b413-f9baf125ed12")
-		(property "Reference" "#PWR02931"
+		(property "Reference" "#PWR030022"
 			(at 202.565 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -9318,7 +9318,7 @@
 		(instances
 			(project "Backplane"
 				(path "/c6da991a-d3ed-4ac1-8b0d-12cd7ba8539b/fc524bed-e1de-43ff-9b23-75610ded7ea1"
-					(reference "#PWR02931")
+					(reference "#PWR030022")
 					(unit 1)
 				)
 			)
@@ -9335,7 +9335,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4accd592-5a55-4c68-b19b-c16c48698360")
-		(property "Reference" "#PWR0260"
+		(property "Reference" "#PWR030007"
 			(at 79.375 194.945 0)
 			(hide yes)
 			(show_name no)
@@ -9395,7 +9395,7 @@
 		(instances
 			(project "Backplane"
 				(path "/c6da991a-d3ed-4ac1-8b0d-12cd7ba8539b/fc524bed-e1de-43ff-9b23-75610ded7ea1"
-					(reference "#PWR0260")
+					(reference "#PWR030007")
 					(unit 1)
 				)
 			)
@@ -9412,7 +9412,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4cc853f2-2293-462f-aa24-cba895ef72a9")
-		(property "Reference" "#PWR0263"
+		(property "Reference" "#PWR030011"
 			(at 120.015 175.895 0)
 			(hide yes)
 			(show_name no)
@@ -9473,7 +9473,7 @@
 		(instances
 			(project "Backplane"
 				(path "/c6da991a-d3ed-4ac1-8b0d-12cd7ba8539b/fc524bed-e1de-43ff-9b23-75610ded7ea1"
-					(reference "#PWR0263")
+					(reference "#PWR030011")
 					(unit 1)
 				)
 			)
@@ -9490,7 +9490,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "572af0f2-9b2f-442a-9879-f8ce9d6e3f9e")
-		(property "Reference" "C217"
+		(property "Reference" "C30002"
 			(at 154.305 179.7049 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9565,7 +9565,7 @@
 		(instances
 			(project "Backplane"
 				(path "/c6da991a-d3ed-4ac1-8b0d-12cd7ba8539b/fc524bed-e1de-43ff-9b23-75610ded7ea1"
-					(reference "C217")
+					(reference "C30002")
 					(unit 1)
 				)
 			)
@@ -9582,7 +9582,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "58ab6f0c-d2b2-4c7c-af9f-698e30068962")
-		(property "Reference" "R3003"
+		(property "Reference" "R30004"
 			(at 201.93 143.51 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9655,7 +9655,7 @@
 		(instances
 			(project "Backplane"
 				(path "/c6da991a-d3ed-4ac1-8b0d-12cd7ba8539b/fc524bed-e1de-43ff-9b23-75610ded7ea1"
-					(reference "R3003")
+					(reference "R30004")
 					(unit 1)
 				)
 			)
@@ -9672,7 +9672,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "596150ac-643b-48e7-b069-ba540d1d2a84")
-		(property "Reference" "#PWR0262"
+		(property "Reference" "#PWR030010"
 			(at 88.9 194.945 0)
 			(hide yes)
 			(show_name no)
@@ -9732,7 +9732,7 @@
 		(instances
 			(project "Backplane"
 				(path "/c6da991a-d3ed-4ac1-8b0d-12cd7ba8539b/fc524bed-e1de-43ff-9b23-75610ded7ea1"
-					(reference "#PWR0262")
+					(reference "#PWR030010")
 					(unit 1)
 				)
 			)
@@ -9749,7 +9749,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5a19f136-a107-4e08-90e8-78b6770c8fda")
-		(property "Reference" "U2901"
+		(property "Reference" "U30004"
 			(at 251.46 17.78 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10120,7 +10120,7 @@
 		(instances
 			(project "Backplane"
 				(path "/c6da991a-d3ed-4ac1-8b0d-12cd7ba8539b/fc524bed-e1de-43ff-9b23-75610ded7ea1"
-					(reference "U2901")
+					(reference "U30004")
 					(unit 1)
 				)
 			)
@@ -10137,7 +10137,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5c3475bd-319e-4b4e-b683-10383689af90")
-		(property "Reference" "R1114"
+		(property "Reference" "R30003"
 			(at 204.47 87.63 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10212,7 +10212,7 @@
 		(instances
 			(project "Backplane"
 				(path "/c6da991a-d3ed-4ac1-8b0d-12cd7ba8539b/fc524bed-e1de-43ff-9b23-75610ded7ea1"
-					(reference "R1114")
+					(reference "R30003")
 					(unit 1)
 				)
 			)
@@ -10231,7 +10231,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6042859d-e7e0-49a4-8d21-b0f340395d08")
-		(property "Reference" "#PWR0107"
+		(property "Reference" "#PWR030026"
 			(at 222.25 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -10291,7 +10291,7 @@
 		(instances
 			(project "Backplane"
 				(path "/c6da991a-d3ed-4ac1-8b0d-12cd7ba8539b/fc524bed-e1de-43ff-9b23-75610ded7ea1"
-					(reference "#PWR0107")
+					(reference "#PWR030026")
 					(unit 1)
 				)
 			)
@@ -10309,7 +10309,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6d7663f8-3023-46a8-ba28-35e2be0ff6e9")
-		(property "Reference" "#PWR0101"
+		(property "Reference" "#PWR030027"
 			(at 229.87 24.13 0)
 			(hide yes)
 			(show_name no)
@@ -10370,7 +10370,7 @@
 		(instances
 			(project "Backplane"
 				(path "/c6da991a-d3ed-4ac1-8b0d-12cd7ba8539b/fc524bed-e1de-43ff-9b23-75610ded7ea1"
-					(reference "#PWR0101")
+					(reference "#PWR030027")
 					(unit 1)
 				)
 			)
@@ -10387,7 +10387,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7f770772-4aba-45c8-95f6-3529675e37b2")
-		(property "Reference" "#PWR0269"
+		(property "Reference" "#PWR030003"
 			(at 63.5 180.975 0)
 			(hide yes)
 			(show_name no)
@@ -10448,7 +10448,7 @@
 		(instances
 			(project "Backplane"
 				(path "/c6da991a-d3ed-4ac1-8b0d-12cd7ba8539b/fc524bed-e1de-43ff-9b23-75610ded7ea1"
-					(reference "#PWR0269")
+					(reference "#PWR030003")
 					(unit 1)
 				)
 			)
@@ -10466,7 +10466,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "893412ed-92a6-4943-a0f7-d603824465f5")
-		(property "Reference" "#PWR0105"
+		(property "Reference" "#PWR030021"
 			(at 168.275 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -10526,7 +10526,7 @@
 		(instances
 			(project "Backplane"
 				(path "/c6da991a-d3ed-4ac1-8b0d-12cd7ba8539b/fc524bed-e1de-43ff-9b23-75610ded7ea1"
-					(reference "#PWR0105")
+					(reference "#PWR030021")
 					(unit 1)
 				)
 			)
@@ -10544,7 +10544,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8f08daf7-3213-4ba0-b87b-51b6d71a7f43")
-		(property "Reference" "#PWR02935"
+		(property "Reference" "#PWR030025"
 			(at 204.47 143.51 0)
 			(hide yes)
 			(show_name no)
@@ -10604,7 +10604,7 @@
 		(instances
 			(project "Backplane"
 				(path "/c6da991a-d3ed-4ac1-8b0d-12cd7ba8539b/fc524bed-e1de-43ff-9b23-75610ded7ea1"
-					(reference "#PWR02935")
+					(reference "#PWR030025")
 					(unit 1)
 				)
 			)
@@ -10622,7 +10622,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "91b4df6d-c1dd-42fe-bd73-3819b65be68c")
-		(property "Reference" "C101"
+		(property "Reference" "C30003"
 			(at 205.74 118.1099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10697,7 +10697,7 @@
 		(instances
 			(project "Backplane"
 				(path "/c6da991a-d3ed-4ac1-8b0d-12cd7ba8539b/fc524bed-e1de-43ff-9b23-75610ded7ea1"
-					(reference "C101")
+					(reference "C30003")
 					(unit 1)
 				)
 			)
@@ -10715,7 +10715,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9260ffaf-f30f-4c69-ba48-df98c6a97755")
-		(property "Reference" "R101"
+		(property "Reference" "R30005"
 			(at 223.52 32.385 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10789,7 +10789,7 @@
 		(instances
 			(project "Backplane"
 				(path "/c6da991a-d3ed-4ac1-8b0d-12cd7ba8539b/fc524bed-e1de-43ff-9b23-75610ded7ea1"
-					(reference "R101")
+					(reference "R30005")
 					(unit 1)
 				)
 			)
@@ -10807,7 +10807,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9b0f9b65-2f8c-4c5e-8875-5808752a20f8")
-		(property "Reference" "#PWR0111"
+		(property "Reference" "#PWR030023"
 			(at 202.565 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -10867,7 +10867,7 @@
 		(instances
 			(project "Backplane"
 				(path "/c6da991a-d3ed-4ac1-8b0d-12cd7ba8539b/fc524bed-e1de-43ff-9b23-75610ded7ea1"
-					(reference "#PWR0111")
+					(reference "#PWR030023")
 					(unit 1)
 				)
 			)
@@ -10885,7 +10885,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9f20bf61-6aa6-4e86-88a6-207a15c66fcb")
-		(property "Reference" "#PWR02927"
+		(property "Reference" "#PWR030019"
 			(at 163.83 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -10945,7 +10945,7 @@
 		(instances
 			(project "Backplane"
 				(path "/c6da991a-d3ed-4ac1-8b0d-12cd7ba8539b/fc524bed-e1de-43ff-9b23-75610ded7ea1"
-					(reference "#PWR02927")
+					(reference "#PWR030019")
 					(unit 1)
 				)
 			)
@@ -10964,7 +10964,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a10500e1-15ab-462e-8e35-5af830942525")
-		(property "Reference" "#PWR0112"
+		(property "Reference" "#PWR030020"
 			(at 165.1 166.37 0)
 			(hide yes)
 			(show_name no)
@@ -11024,7 +11024,7 @@
 		(instances
 			(project "Backplane"
 				(path "/c6da991a-d3ed-4ac1-8b0d-12cd7ba8539b/fc524bed-e1de-43ff-9b23-75610ded7ea1"
-					(reference "#PWR0112")
+					(reference "#PWR030020")
 					(unit 1)
 				)
 			)
@@ -11041,7 +11041,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c36bd6e0-baeb-4e88-a39d-fd0f2c600d51")
-		(property "Reference" "#PWR0102"
+		(property "Reference" "#PWR030001"
 			(at 34.925 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -11101,7 +11101,7 @@
 		(instances
 			(project "Backplane"
 				(path "/c6da991a-d3ed-4ac1-8b0d-12cd7ba8539b/fc524bed-e1de-43ff-9b23-75610ded7ea1"
-					(reference "#PWR0102")
+					(reference "#PWR030001")
 					(unit 1)
 				)
 			)
@@ -11119,7 +11119,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d382c5f9-7bc8-45c7-8c26-cb5bde9dc42e")
-		(property "Reference" "#PWR0267"
+		(property "Reference" "#PWR030017"
 			(at 151.13 180.975 0)
 			(hide yes)
 			(show_name no)
@@ -11180,7 +11180,7 @@
 		(instances
 			(project "Backplane"
 				(path "/c6da991a-d3ed-4ac1-8b0d-12cd7ba8539b/fc524bed-e1de-43ff-9b23-75610ded7ea1"
-					(reference "#PWR0267")
+					(reference "#PWR030017")
 					(unit 1)
 				)
 			)
@@ -11198,7 +11198,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d91be188-c1d5-4781-b79c-34797274e9f0")
-		(property "Reference" "C218"
+		(property "Reference" "C30001"
 			(at 60.325 179.7049 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11273,7 +11273,7 @@
 		(instances
 			(project "Backplane"
 				(path "/c6da991a-d3ed-4ac1-8b0d-12cd7ba8539b/fc524bed-e1de-43ff-9b23-75610ded7ea1"
-					(reference "C218")
+					(reference "C30001")
 					(unit 1)
 				)
 			)
@@ -11290,7 +11290,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e033dbeb-5e76-4bf0-bc0e-9a8eafa6aebf")
-		(property "Reference" "U46"
+		(property "Reference" "U30001"
 			(at 161.29 166.9348 0)
 			(hide yes)
 			(show_name no)
@@ -11377,7 +11377,7 @@
 		(instances
 			(project "Backplane"
 				(path "/c6da991a-d3ed-4ac1-8b0d-12cd7ba8539b/fc524bed-e1de-43ff-9b23-75610ded7ea1"
-					(reference "U46")
+					(reference "U30001")
 					(unit 1)
 				)
 			)
@@ -11394,7 +11394,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e4b25bc1-68af-4d49-9ea9-f0f4243a8680")
-		(property "Reference" "#PWR0264"
+		(property "Reference" "#PWR030013"
 			(at 123.825 194.945 0)
 			(hide yes)
 			(show_name no)
@@ -11454,7 +11454,7 @@
 		(instances
 			(project "Backplane"
 				(path "/c6da991a-d3ed-4ac1-8b0d-12cd7ba8539b/fc524bed-e1de-43ff-9b23-75610ded7ea1"
-					(reference "#PWR0264")
+					(reference "#PWR030013")
 					(unit 1)
 				)
 			)
@@ -11471,7 +11471,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e88df83e-23a6-42fc-8f7a-e775703fb04c")
-		(property "Reference" "R208"
+		(property "Reference" "R30002"
 			(at 122.555 175.895 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11544,7 +11544,7 @@
 		(instances
 			(project "Backplane"
 				(path "/c6da991a-d3ed-4ac1-8b0d-12cd7ba8539b/fc524bed-e1de-43ff-9b23-75610ded7ea1"
-					(reference "R208")
+					(reference "R30002")
 					(unit 1)
 				)
 			)
@@ -11563,7 +11563,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ea257843-14df-4ced-be5d-e4e6f90dc469")
-		(property "Reference" "U102"
+		(property "Reference" "U30003"
 			(at 184.15 83.82 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11703,7 +11703,7 @@
 		(instances
 			(project "Backplane"
 				(path "/c6da991a-d3ed-4ac1-8b0d-12cd7ba8539b/fc524bed-e1de-43ff-9b23-75610ded7ea1"
-					(reference "U102")
+					(reference "U30003")
 					(unit 1)
 				)
 			)
@@ -11720,7 +11720,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f142718f-8344-40cc-a017-bfd615a98e2b")
-		(property "Reference" "#PWR0261"
+		(property "Reference" "#PWR030009"
 			(at 88.9 177.165 0)
 			(hide yes)
 			(show_name no)
@@ -11781,7 +11781,7 @@
 		(instances
 			(project "Backplane"
 				(path "/c6da991a-d3ed-4ac1-8b0d-12cd7ba8539b/fc524bed-e1de-43ff-9b23-75610ded7ea1"
-					(reference "#PWR0261")
+					(reference "#PWR030009")
 					(unit 1)
 				)
 			)
@@ -11798,7 +11798,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f7484e2d-2f92-4b6e-ad6b-096c8bad3149")
-		(property "Reference" "#PWR0103"
+		(property "Reference" "#PWR030002"
 			(at 34.925 143.51 0)
 			(hide yes)
 			(show_name no)
@@ -11858,7 +11858,7 @@
 		(instances
 			(project "Backplane"
 				(path "/c6da991a-d3ed-4ac1-8b0d-12cd7ba8539b/fc524bed-e1de-43ff-9b23-75610ded7ea1"
-					(reference "#PWR0103")
+					(reference "#PWR030002")
 					(unit 1)
 				)
 			)
@@ -11875,7 +11875,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "fb6e8292-6a35-4a29-81e3-894417b78581")
-		(property "Reference" "#PWR0106"
+		(property "Reference" "#PWR030008"
 			(at 80.01 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -11935,7 +11935,7 @@
 		(instances
 			(project "Backplane"
 				(path "/c6da991a-d3ed-4ac1-8b0d-12cd7ba8539b/fc524bed-e1de-43ff-9b23-75610ded7ea1"
-					(reference "#PWR0106")
+					(reference "#PWR030008")
 					(unit 1)
 				)
 			)
@@ -11952,7 +11952,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "fdee0fbe-444a-4bb4-9b57-7c253ce40602")
-		(property "Reference" "U47"
+		(property "Reference" "U30002"
 			(at 205.74 166.9348 0)
 			(hide yes)
 			(show_name no)
@@ -12039,7 +12039,7 @@
 		(instances
 			(project "Backplane"
 				(path "/c6da991a-d3ed-4ac1-8b0d-12cd7ba8539b/fc524bed-e1de-43ff-9b23-75610ded7ea1"
-					(reference "U47")
+					(reference "U30002")
 					(unit 1)
 				)
 			)

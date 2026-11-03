@@ -2738,12 +2738,6 @@
 		(uuid "2df226bf-7d30-4f93-841a-d755b43534a9")
 	)
 	(junction
-		(at 34.925 64.77)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "38d100ee-638b-4bf5-a027-853616b2d8ec")
-	)
-	(junction
 		(at 53.975 137.795)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2895,26 +2889,6 @@
 	)
 	(wire
 		(pts
-			(xy 33.02 67.945) (xy 34.925 67.945)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0e3f87e2-3cbd-42bc-8042-0d89daeecb3d")
-	)
-	(wire
-		(pts
-			(xy 34.925 64.77) (xy 34.925 67.945)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0fc6758c-e703-4489-8df3-ffc51cc4ba0c")
-	)
-	(wire
-		(pts
 			(xy 165.1 95.25) (xy 170.815 95.25)
 		)
 		(stroke
@@ -3035,16 +3009,6 @@
 	)
 	(wire
 		(pts
-			(xy 16.51 64.77) (xy 25.4 64.77)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2af2c8a3-ad9d-4988-8c08-b631eddebe60")
-	)
-	(wire
-		(pts
 			(xy 106.68 112.395) (xy 107.95 112.395)
 		)
 		(stroke
@@ -3112,16 +3076,6 @@
 			(type default)
 		)
 		(uuid "3a34ebe1-b6c3-4754-9603-752d6c65535d")
-	)
-	(wire
-		(pts
-			(xy 34.925 64.77) (xy 33.02 64.77)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3bd30b96-ecb8-4417-aa0b-0f050058f22e")
 	)
 	(wire
 		(pts
@@ -3272,16 +3226,6 @@
 			(type default)
 		)
 		(uuid "523d6e56-0ac9-4591-b61e-9f300f84cb57")
-	)
-	(wire
-		(pts
-			(xy 16.51 67.945) (xy 25.4 67.945)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "55573f2b-4746-4235-9247-e6ca2177c3a0")
 	)
 	(wire
 		(pts
@@ -3552,16 +3496,6 @@
 			(type default)
 		)
 		(uuid "8d4dfbe1-f587-4a99-94c6-77901b567124")
-	)
-	(wire
-		(pts
-			(xy 34.925 62.23) (xy 34.925 64.77)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8dad8f3c-30a0-4def-9c6f-dd28481254ad")
 	)
 	(wire
 		(pts
@@ -4534,16 +4468,6 @@
 		(uuid "75c43b6d-a1e1-4b8a-9152-652b08a08fc2")
 	)
 	(label "I2C^{MOD}_{SCL}"
-		(at 16.51 64.77 0)
-		(effects
-			(font
-				(size 1.016 1.016)
-			)
-			(justify left bottom)
-		)
-		(uuid "7ba7e17e-126b-4677-82a7-d68f39a4df5d")
-	)
-	(label "I2C^{MOD}_{SCL}"
 		(at 114.3 73.025 0)
 		(effects
 			(font
@@ -4622,16 +4546,6 @@
 			(justify right bottom)
 		)
 		(uuid "a1375f08-e670-4e8a-8420-2a094c9eb899")
-	)
-	(label "I2C^{MOD}_{SDA}"
-		(at 16.51 67.945 0)
-		(effects
-			(font
-				(size 1.016 1.016)
-			)
-			(justify left bottom)
-		)
-		(uuid "b737f1f6-4fc3-489f-9203-759d45c64d9d")
 	)
 	(label "I2S_SDO"
 		(at 120.65 101.6 180)
@@ -5093,97 +5007,6 @@
 			(project "Backplane_ExpSlot"
 				(path "/89135f31-e012-4e4f-adb0-2a6aa8bf6c1c"
 					(reference "JP5")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 29.21 67.945 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "0e8d04ed-66bf-4eeb-8596-b0e085e0bde0")
-		(property "Reference" "R105"
-			(at 29.21 69.215 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(justify top)
-			)
-		)
-		(property "Value" "10K"
-			(at 29.21 67.945 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 29.21 66.167 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L"
-			(at 29.21 67.945 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 29.21 67.945 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Digikey Part No" "311-10.0KHRCT-ND"
-			(at 29.21 67.945 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "70b6bb93-5103-4e02-af54-cb204ca2bf8c")
-		)
-		(pin "2"
-			(uuid "b26e63e1-1d02-4bee-93ad-5658ff9e73c6")
-		)
-		(instances
-			(project "Backplane_ExpSlot"
-				(path "/89135f31-e012-4e4f-adb0-2a6aa8bf6c1c"
-					(reference "R105")
 					(unit 1)
 				)
 			)
@@ -6301,7 +6124,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_2.00mm:PinHeader_2x08_P2.00mm_Vertical"
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_2x08_P2.54mm_Vertical"
 			(at 40.005 128.905 0)
 			(hide yes)
 			(show_name no)
@@ -6629,83 +6452,6 @@
 			(project "Backplane_ExpSlot"
 				(path "/89135f31-e012-4e4f-adb0-2a6aa8bf6c1c"
 					(reference "JP7")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+3V3")
-		(at 34.925 62.23 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "6a06374b-1ab4-4bf5-a6a5-be73e217e17d")
-		(property "Reference" "#PWR0127"
-			(at 34.925 66.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3V3"
-			(at 34.925 59.055 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 34.925 62.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 34.925 62.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 34.925 62.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "f2ab5643-98bd-4405-9631-053d6c59fcc6")
-		)
-		(instances
-			(project "Backplane_ExpSlot"
-				(path "/89135f31-e012-4e4f-adb0-2a6aa8bf6c1c"
-					(reference "#PWR0127")
 					(unit 1)
 				)
 			)
@@ -8642,98 +8388,6 @@
 			(project "Backplane_ExpSlot"
 				(path "/89135f31-e012-4e4f-adb0-2a6aa8bf6c1c"
 					(reference "#PWR019")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 29.21 64.77 270)
-		(mirror x)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "d8ff3f90-3028-4e35-b74f-dbfd4bb1bd4f")
-		(property "Reference" "R104"
-			(at 29.21 63.5 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(justify top)
-			)
-		)
-		(property "Value" "10K"
-			(at 29.21 64.77 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 29.21 66.548 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L"
-			(at 29.21 64.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 29.21 64.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Digikey Part No" "311-10.0KHRCT-ND"
-			(at 29.21 64.77 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "4669ec04-8775-4315-9c1f-681c7cdf54b3")
-		)
-		(pin "2"
-			(uuid "5fe5137b-6aaf-40d5-89b3-adaa7d6736d3")
-		)
-		(instances
-			(project "Backplane_ExpSlot"
-				(path "/89135f31-e012-4e4f-adb0-2a6aa8bf6c1c"
-					(reference "R104")
 					(unit 1)
 				)
 			)
